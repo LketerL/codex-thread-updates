@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.codex/
+tools/context.local.json
+*.sqlite*
+*.jsonl
+*.bak*
+*.stage-*
+.env
+.env.*
